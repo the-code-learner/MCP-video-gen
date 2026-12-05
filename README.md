@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/repository-banner.svg" alt="MCP-video-gen — repository banner" width="100%" />
+</p>
+
 # MCP Video Gen
 
 A self-hosted MCP server that can expose local media-generation backends such as ComfyUI and Blender while also providing local media analysis, editing, FFmpeg, HyperFrames, timeline, subtitle, speech, and audio utilities.
