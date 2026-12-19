@@ -4,9 +4,16 @@
 
 # MCP Video Gen
 
-A self-hosted MCP server that can expose local media-generation backends such as ComfyUI and Blender while also providing local media analysis, editing, FFmpeg, HyperFrames, timeline, subtitle, speech, and audio utilities.
+Self-hosted MCP server for local media editing, subtitles and audio, with optional ComfyUI and Blender backends.
 
 The project is designed for **Portainer-only deployments**: the public repository contains a normal multi-file application, while a single `video-mcp.yml` Stack acts as a bootstrap loader for immutable GitHub Releases.
+
+## First workflow
+
+![Example workflow](./assets/workflow.svg)
+
+Start with a short local clip and inspect its duration. Check backend availability separately before requesting a render. If a backend reports `available=false`, keep the clip and continue with local tools.
+[Five-second tutorial](./docs/project-tour/video.md) · [Sample MP4 with test tone](./docs/project-tour/reference.mp4) · [Generate locally](./docs/project-tour/make.sh) · [Selected changes](./docs/project-tour/changes.md)
 
 ## Capabilities
 
